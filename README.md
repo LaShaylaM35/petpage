@@ -14,3 +14,7 @@ The React Compiler is currently not compatible with SWC. See [this issue](https:
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+<img width="1920" height="1080" alt="Screenshot 2026-02-22 000328" src="https://github.com/user-attachments/assets/67255aaa-53f9-4ac6-a561-b16989eb612e" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-02-22 000328" src="https://github.com/user-attachments/assets/78bb665b-06bc-4f17-a522-7a29e8668f3a" />
